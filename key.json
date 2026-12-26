@@ -1,0 +1,252 @@
+{
+  "T01": {
+    "group": "DNS",
+    "label": "U",
+    "reason": "A reply for another address family cannot settle the A lookup."
+  },
+  "T02": {
+    "group": "Payments",
+    "label": "Y",
+    "reason": "Thirty thousand millionths equal three hundredths."
+  },
+  "T03": {
+    "group": "Payments",
+    "label": "U",
+    "reason": "Manifest and transport are different artifacts."
+  },
+  "T04": {
+    "group": "Evidence",
+    "label": "U",
+    "reason": "One missing region prevents a universal conclusion."
+  },
+  "T05": {
+    "group": "Payments",
+    "label": "N",
+    "reason": "The challenge only offers terms."
+  },
+  "T06": {
+    "group": "Discovery",
+    "label": "U",
+    "reason": "Receipt alone does not establish approval."
+  },
+  "T07": {
+    "group": "Discovery",
+    "label": "N",
+    "reason": "HEAD and GET differ even if a server supports both."
+  },
+  "T08": {
+    "group": "API",
+    "label": "U",
+    "reason": "Final status alone cannot prove a redirect."
+  },
+  "T09": {
+    "group": "DNS",
+    "label": "Y",
+    "reason": "A reply for another address family cannot settle the A lookup."
+  },
+  "T10": {
+    "group": "API",
+    "label": "Y",
+    "reason": "Final status alone cannot prove a redirect."
+  },
+  "T11": {
+    "group": "Evidence",
+    "label": "N",
+    "reason": "Later events cannot cause earlier onset. Sequence alone is insufficient."
+  },
+  "T12": {
+    "group": "Discovery",
+    "label": "Y",
+    "reason": "Different queries can have different rankings."
+  },
+  "T13": {
+    "group": "DNS",
+    "label": "U",
+    "reason": "Remaining cache life does not identify original TTL."
+  },
+  "T14": {
+    "group": "Evidence",
+    "label": "Y",
+    "reason": "Equality does not exceed a strict bound."
+  },
+  "T15": {
+    "group": "Discovery",
+    "label": "U",
+    "reason": "Pagination leaves the unobserved pages open."
+  },
+  "T16": {
+    "group": "Payments",
+    "label": "Y",
+    "reason": "Compare chain identifiers directly."
+  },
+  "T17": {
+    "group": "API",
+    "label": "N",
+    "reason": "The observed status must match the specified method and path."
+  },
+  "T18": {
+    "group": "DNS",
+    "label": "N",
+    "reason": "Implicit mail fallback is outside the explicit MX claim."
+  },
+  "T19": {
+    "group": "Payments",
+    "label": "N",
+    "reason": "Thirty thousand millionths equal three hundredths."
+  },
+  "T20": {
+    "group": "Discovery",
+    "label": "N",
+    "reason": "Different queries can have different rankings."
+  },
+  "T21": {
+    "group": "DNS",
+    "label": "Y",
+    "reason": "Order is immaterial to set equality."
+  },
+  "T22": {
+    "group": "API",
+    "label": "N",
+    "reason": "A quoted number is a string."
+  },
+  "T23": {
+    "group": "Evidence",
+    "label": "U",
+    "reason": "An unstated offset cannot be assumed."
+  },
+  "T24": {
+    "group": "Payments",
+    "label": "N",
+    "reason": "Compare chain identifiers directly."
+  },
+  "T25": {
+    "group": "DNS",
+    "label": "N",
+    "reason": "A timeout cannot establish absence."
+  },
+  "T26": {
+    "group": "Payments",
+    "label": "N",
+    "reason": "Manifest and transport are different artifacts."
+  },
+  "T27": {
+    "group": "Discovery",
+    "label": "Y",
+    "reason": "HEAD and GET differ even if a server supports both."
+  },
+  "T28": {
+    "group": "Discovery",
+    "label": "N",
+    "reason": "Receipt alone does not establish approval."
+  },
+  "T29": {
+    "group": "API",
+    "label": "Y",
+    "reason": "The observed status must match the specified method and path."
+  },
+  "T30": {
+    "group": "DNS",
+    "label": "Y",
+    "reason": "Implicit mail fallback is outside the explicit MX claim."
+  },
+  "T31": {
+    "group": "Evidence",
+    "label": "Y",
+    "reason": "One missing region prevents a universal conclusion."
+  },
+  "T32": {
+    "group": "Discovery",
+    "label": "Y",
+    "reason": "Pagination leaves the unobserved pages open."
+  },
+  "T33": {
+    "group": "API",
+    "label": "Y",
+    "reason": "Age zero alone fits both observations."
+  },
+  "T34": {
+    "group": "Payments",
+    "label": "U",
+    "reason": "The challenge only offers terms."
+  },
+  "T35": {
+    "group": "Evidence",
+    "label": "N",
+    "reason": "Two missing outcomes allow a range of 98 to 100 percent."
+  },
+  "T36": {
+    "group": "Payments",
+    "label": "Y",
+    "reason": "Signing does not show settlement."
+  },
+  "T37": {
+    "group": "DNS",
+    "label": "Y",
+    "reason": "Remaining cache life does not identify original TTL."
+  },
+  "T38": {
+    "group": "API",
+    "label": "U",
+    "reason": "A body hint is not a header."
+  },
+  "T39": {
+    "group": "Discovery",
+    "label": "Y",
+    "reason": "Fetching does not guarantee inclusion."
+  },
+  "T40": {
+    "group": "API",
+    "label": "N",
+    "reason": "A body hint is not a header."
+  },
+  "T41": {
+    "group": "DNS",
+    "label": "U",
+    "reason": "A timeout cannot establish absence."
+  },
+  "T42": {
+    "group": "Evidence",
+    "label": "N",
+    "reason": "Equality does not exceed a strict bound."
+  },
+  "T43": {
+    "group": "Evidence",
+    "label": "U",
+    "reason": "Two missing outcomes allow a range of 98 to 100 percent."
+  },
+  "T44": {
+    "group": "API",
+    "label": "N",
+    "reason": "Age zero alone fits both observations."
+  },
+  "T45": {
+    "group": "Payments",
+    "label": "U",
+    "reason": "Signing does not show settlement."
+  },
+  "T46": {
+    "group": "DNS",
+    "label": "N",
+    "reason": "Order is immaterial to set equality."
+  },
+  "T47": {
+    "group": "API",
+    "label": "Y",
+    "reason": "A quoted number is a string."
+  },
+  "T48": {
+    "group": "Discovery",
+    "label": "N",
+    "reason": "Fetching does not guarantee inclusion."
+  },
+  "T49": {
+    "group": "Evidence",
+    "label": "U",
+    "reason": "Later events cannot cause earlier onset. Sequence alone is insufficient."
+  },
+  "T50": {
+    "group": "Evidence",
+    "label": "Y",
+    "reason": "An unstated offset cannot be assumed."
+  }
+}

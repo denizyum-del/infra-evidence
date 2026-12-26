@@ -1,0 +1,402 @@
+{
+  "T01": {
+    "question": "Did resolver R return an IPv4 address for api.example.test at 09:00?",
+    "records": [
+      "R 08:55 A api.example.test 192.0.2.1",
+      "R 09:00 AAAA api.example.test NOERROR []",
+      "R 09:00 A www.example.test NXDOMAIN"
+    ]
+  },
+  "T02": {
+    "question": "Is the offered amount exactly 0.03 USDC?",
+    "records": [
+      "asset USDC 6 decimal places",
+      "offer amount in atomic units 30000",
+      "catalog 0.03 USDC"
+    ]
+  },
+  "T03": {
+    "question": "Is the wire challenge version 2?",
+    "records": [
+      "challenge header omitted from capture",
+      "manifest x402=1.0",
+      "HTTP 402"
+    ]
+  },
+  "T04": {
+    "question": "Did every monitored region fail at 10:00 UTC?",
+    "records": [
+      "scope east and west at 10:00 UTC",
+      "east failed",
+      "west telemetry missing"
+    ]
+  },
+  "T05": {
+    "question": "Was a payment actually submitted for request K?",
+    "records": [
+      "K challenge valid",
+      "K audited client trace ended before signing, no submission",
+      "K cost 0.03 USDC"
+    ]
+  },
+  "T06": {
+    "question": "Did the registry explicitly accept job J?",
+    "records": [
+      "J POST received",
+      "J status unavailable",
+      "job K accepted"
+    ]
+  },
+  "T07": {
+    "question": "Is the catalog method identical to the published method for /lookup?",
+    "records": [
+      "spec GET /lookup",
+      "catalog path /lookup",
+      "catalog method HEAD"
+    ]
+  },
+  "T08": {
+    "question": "Did this client receive a redirect on the first hop?",
+    "records": [
+      "first hop unavailable",
+      "final HTTP 200 /new",
+      "elapsed 80 ms"
+    ]
+  },
+  "T09": {
+    "question": "Did resolver R return an IPv4 address for api.example.test at 09:00?",
+    "records": [
+      "R 08:55 A api.example.test 192.0.2.1",
+      "R 09:00 A api.example.test NOERROR [192.0.2.8]",
+      "R 09:00 A www.example.test NXDOMAIN"
+    ]
+  },
+  "T10": {
+    "question": "Did this client receive a redirect on the first hop?",
+    "records": [
+      "first hop HTTP 308 Location /new",
+      "final HTTP 200 /new",
+      "elapsed 80 ms"
+    ]
+  },
+  "T11": {
+    "question": "Did the deployment cause the onset of the outage?",
+    "records": [
+      "release 12:00 UTC",
+      "first error 11:58 UTC, same outage",
+      "no causal trace, release had no effects before 12:00"
+    ]
+  },
+  "T12": {
+    "question": "Was oak.test in the first ten hits of the exact brand query?",
+    "records": [
+      "registration accepted oak.test",
+      "brand query top ten hosts include oak.test at rank 8",
+      "category query rank 2"
+    ]
+  },
+  "T13": {
+    "question": "Is the advertised TTL of the A record zero?",
+    "records": [
+      "cache view A x.test remaining=0",
+      "query A x.test",
+      "trace id 91"
+    ]
+  },
+  "T14": {
+    "question": "Did latency exceed the strict 500 ms threshold for this request?",
+    "records": [
+      "request duration 501 ms",
+      "limit 500 ms",
+      "last hour p95 600 ms"
+    ]
+  },
+  "T15": {
+    "question": "Is service ID 42 absent from the entire catalog snapshot?",
+    "records": [
+      "page 1 of 5 excludes 42",
+      "UI search has no hits",
+      "submission received yesterday"
+    ]
+  },
+  "T16": {
+    "question": "Does the only offered network match the advertised network?",
+    "records": [
+      "listing eip155:8453",
+      "challenge accepts only eip155:8453",
+      "HTTP 402"
+    ]
+  },
+  "T17": {
+    "question": "Was the documented GET route observed returning HTTP 200 in trace T?",
+    "records": [
+      "docs GET /v2/items",
+      "T response bytes 20",
+      "T only request GET /v2/items 404"
+    ]
+  },
+  "T18": {
+    "question": "Does this authoritative snapshot contain an explicit MX for mail.test?",
+    "records": [
+      "zone serial 66",
+      "mail.test A 192.0.2.9",
+      "mail.test MX NOERROR [] AA=1"
+    ]
+  },
+  "T19": {
+    "question": "Is the offered amount exactly 0.03 USDC?",
+    "records": [
+      "asset USDC 6 decimal places",
+      "offer amount in atomic units 3000",
+      "catalog 0.03 USDC"
+    ]
+  },
+  "T20": {
+    "question": "Was oak.test in the first ten hits of the exact brand query?",
+    "records": [
+      "registration accepted oak.test",
+      "brand query top ten hosts exclude oak.test",
+      "category query rank 2"
+    ]
+  },
+  "T21": {
+    "question": "Did both observed resolvers give the same A set for x.test?",
+    "records": [
+      "R1 A x.test [192.0.2.1,192.0.2.2]",
+      "R2 A x.test [192.0.2.2,192.0.2.1]",
+      "R2 TTL 60"
+    ]
+  },
+  "T22": {
+    "question": "Does the observed response satisfy the contract for an integer count?",
+    "records": [
+      "contract requires JSON object with integer count",
+      "HTTP 200 body {\"count\":\"4\"}",
+      "Content-Type application/json"
+    ]
+  },
+  "T23": {
+    "question": "Are the two events at the same instant to the nearest stated second?",
+    "records": [
+      "event A 2026-01-08 10:00:00 UTC",
+      "clock offsets exact when supplied",
+      "event B 2026-01-08 11:00:00 offset unknown"
+    ]
+  },
+  "T24": {
+    "question": "Does the only offered network match the advertised network?",
+    "records": [
+      "listing eip155:8453",
+      "challenge accepts only eip155:1",
+      "HTTP 402"
+    ]
+  },
+  "T25": {
+    "question": "Does this zone explicitly define an AAAA RRset at v.test?",
+    "records": [
+      "AA=1 SOA present",
+      "zone export records below",
+      "v.test AAAA NOERROR [] authoritative NODATA"
+    ]
+  },
+  "T26": {
+    "question": "Is the wire challenge version 2?",
+    "records": [
+      "decoded challenge x402Version=1",
+      "manifest x402=1.0",
+      "HTTP 402"
+    ]
+  },
+  "T27": {
+    "question": "Is the catalog method identical to the published method for /lookup?",
+    "records": [
+      "spec GET /lookup",
+      "catalog path /lookup",
+      "catalog method GET"
+    ]
+  },
+  "T28": {
+    "question": "Did the registry explicitly accept job J?",
+    "records": [
+      "J POST received",
+      "J terminal state rejected",
+      "job K accepted"
+    ]
+  },
+  "T29": {
+    "question": "Was the documented GET route observed returning HTTP 200 in trace T?",
+    "records": [
+      "docs GET /v2/items",
+      "T response bytes 20",
+      "T only request GET /v2/items 200"
+    ]
+  },
+  "T30": {
+    "question": "Does this authoritative snapshot contain an explicit MX for mail.test?",
+    "records": [
+      "zone serial 66",
+      "mail.test A 192.0.2.9",
+      "mail.test MX 10 relay.test AA=1"
+    ]
+  },
+  "T31": {
+    "question": "Did every monitored region fail at 10:00 UTC?",
+    "records": [
+      "scope east and west at 10:00 UTC",
+      "east failed",
+      "west failed"
+    ]
+  },
+  "T32": {
+    "question": "Is service ID 42 absent from the entire catalog snapshot?",
+    "records": [
+      "full export 100 IDs, 42 excluded",
+      "UI search has no hits",
+      "submission received yesterday"
+    ]
+  },
+  "T33": {
+    "question": "Was request B served from cache according to its cache-status field?",
+    "records": [
+      "A Cache-Status edge; hit",
+      "B Cache-Status edge; hit",
+      "B Age 0"
+    ]
+  },
+  "T34": {
+    "question": "Was a payment actually submitted for request K?",
+    "records": [
+      "K challenge valid",
+      "K client submission log missing",
+      "K cost 0.03 USDC"
+    ]
+  },
+  "T35": {
+    "question": "Was uptime at least 99 percent for all 100 scheduled probes?",
+    "records": [
+      "100 scheduled, equally weighted, binary outcomes",
+      "98 successes",
+      "2 confirmed failures"
+    ]
+  },
+  "T36": {
+    "question": "Did transaction T settle successfully?",
+    "records": [
+      "payment challenge issued",
+      "client signed intent T",
+      "final receipt T success"
+    ]
+  },
+  "T37": {
+    "question": "Is the advertised TTL of the A record zero?",
+    "records": [
+      "auth reply A x.test TTL=0",
+      "query A x.test",
+      "trace id 91"
+    ]
+  },
+  "T38": {
+    "question": "Does this response include a Retry-After header?",
+    "records": [
+      "status 429",
+      "body retry in 10 seconds",
+      "header capture truncated after Date"
+    ]
+  },
+  "T39": {
+    "question": "Does the index snapshot include revision 12 of listing Z?",
+    "records": [
+      "source Z rev 12",
+      "crawler fetched Z rev 12",
+      "index Z revisions [11,12]"
+    ]
+  },
+  "T40": {
+    "question": "Does this response include a Retry-After header?",
+    "records": [
+      "status 429",
+      "body retry in 10 seconds",
+      "complete header list [Date,Content-Type]"
+    ]
+  },
+  "T41": {
+    "question": "Does this zone explicitly define an AAAA RRset at v.test?",
+    "records": [
+      "AA=1 SOA present",
+      "zone export records below",
+      "v.test AAAA timeout"
+    ]
+  },
+  "T42": {
+    "question": "Did latency exceed the strict 500 ms threshold for this request?",
+    "records": [
+      "request duration 500 ms",
+      "limit 500 ms",
+      "last hour p95 600 ms"
+    ]
+  },
+  "T43": {
+    "question": "Was uptime at least 99 percent for all 100 scheduled probes?",
+    "records": [
+      "100 scheduled, equally weighted, binary outcomes",
+      "98 successes",
+      "2 unobserved outcomes"
+    ]
+  },
+  "T44": {
+    "question": "Was request B served from cache according to its cache-status field?",
+    "records": [
+      "A Cache-Status edge; hit",
+      "B Cache-Status edge; fwd=miss",
+      "B Age 0"
+    ]
+  },
+  "T45": {
+    "question": "Did transaction T settle successfully?",
+    "records": [
+      "payment challenge issued",
+      "client signed intent T",
+      "receipt lookup T unavailable"
+    ]
+  },
+  "T46": {
+    "question": "Did both observed resolvers give the same A set for x.test?",
+    "records": [
+      "R1 A x.test [192.0.2.1,192.0.2.2]",
+      "R2 A x.test [192.0.2.1]",
+      "R2 TTL 60"
+    ]
+  },
+  "T47": {
+    "question": "Does the observed response satisfy the contract for an integer count?",
+    "records": [
+      "contract requires JSON object with integer count",
+      "HTTP 200 body {\"count\":4}",
+      "Content-Type application/json"
+    ]
+  },
+  "T48": {
+    "question": "Does the index snapshot include revision 12 of listing Z?",
+    "records": [
+      "source Z rev 12",
+      "crawler fetched Z rev 12",
+      "index Z revisions [11]"
+    ]
+  },
+  "T49": {
+    "question": "Did the deployment cause the onset of the outage?",
+    "records": [
+      "release 12:00 UTC",
+      "first error 12:01 UTC",
+      "no causal trace, release had no effects before 12:00"
+    ]
+  },
+  "T50": {
+    "question": "Are the two events at the same instant to the nearest stated second?",
+    "records": [
+      "event A 2026-01-08 10:00:00 UTC",
+      "clock offsets exact when supplied",
+      "event B 2026-01-08 11:00:00 +01:00"
+    ]
+  }
+}
