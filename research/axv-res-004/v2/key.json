@@ -1,0 +1,386 @@
+{
+  "Alder": {
+    "truth": 120,
+    "gain": 97,
+    "kind": "separate",
+    "estimates": [
+      143,
+      81,
+      87
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 150, mandatory handling 5, deduct negotiated credit 12. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 53k plus 7 racks at 4k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 79k. Add 14k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Alder | consolidate cold storage. Avoided spend 125k, new transition fee 30k, additional unconditional incentive 2k."
+  },
+  "Brook": {
+    "truth": 260,
+    "gain": 257,
+    "kind": "common",
+    "estimates": [
+      273,
+      265,
+      282
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 269, mandatory handling 8, deduct negotiated credit 4. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 241k plus 4 shipments at 6k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 273k. Add 16k local premium. Subtract 7k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Brook | switch parcel carriers. Avoided spend 285k, new transition fee 35k, additional unconditional incentive 7k."
+  },
+  "Cove": {
+    "truth": 240,
+    "gain": 266,
+    "kind": "common",
+    "estimates": [
+      281,
+      281,
+      282
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 283, mandatory handling 4, deduct negotiated credit 6. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 266k plus 5 valves at 3k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 282k. Add 8k local premium. Subtract 8k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Cove | defer pump overhaul. Avoided spend 294k, new transition fee 35k, additional unconditional incentive 7k."
+  },
+  "Dune": {
+    "truth": 320,
+    "gain": 343,
+    "kind": "separate",
+    "estimates": [
+      290,
+      342,
+      281
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 283, mandatory handling 11, deduct negotiated credit 4. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 307k plus 5 bins at 7k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 267k. Add 20k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Dune | automate return sorting. Avoided spend 350k, new transition fee 13k, additional unconditional incentive 6k."
+  },
+  "Elm": {
+    "truth": 270,
+    "gain": 223,
+    "kind": "common",
+    "estimates": [
+      245,
+      235,
+      231
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 249, mandatory handling 9, deduct negotiated credit 13. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 195k plus 8 crates at 5k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 228k. Add 14k local premium. Subtract 11k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Elm | relocate spare parts. Avoided spend 251k, new transition fee 33k, additional unconditional incentive 5k."
+  },
+  "Finch": {
+    "truth": 200,
+    "gain": 174,
+    "kind": "common",
+    "estimates": [
+      238,
+      227,
+      214
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 247, mandatory handling 4, deduct negotiated credit 13. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 199k plus 4 tickets at 7k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 207k. Add 22k local premium. Subtract 15k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Finch | combine support queues. Avoided spend 196k, new transition fee 29k, additional unconditional incentive 7k."
+  },
+  "Grove": {
+    "truth": 100,
+    "gain": 60,
+    "kind": "common",
+    "estimates": [
+      64,
+      68,
+      69
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 64, mandatory handling 6, deduct negotiated credit 6. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 26k plus 7 racks at 6k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 54k. Add 20k local premium. Subtract 5k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Grove | consolidate cold storage. Avoided spend 88k, new transition fee 32k, additional unconditional incentive 4k."
+  },
+  "Heath": {
+    "truth": 250,
+    "gain": 216,
+    "kind": "separate",
+    "estimates": [
+      282,
+      218,
+      257
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 288, mandatory handling 7, deduct negotiated credit 13. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 162k plus 8 shipments at 7k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 247k. Add 16k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Heath | switch parcel carriers. Avoided spend 224k, new transition fee 11k, additional unconditional incentive 3k."
+  },
+  "Iris": {
+    "truth": 110,
+    "gain": 104,
+    "kind": "separate",
+    "estimates": [
+      91,
+      120,
+      126
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 94, mandatory handling 5, deduct negotiated credit 8. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 99k plus 3 valves at 7k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 117k. Add 15k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Iris | defer pump overhaul. Avoided spend 126k, new transition fee 25k, additional unconditional incentive 3k."
+  },
+  "Jade": {
+    "truth": 220,
+    "gain": 239,
+    "kind": "common",
+    "estimates": [
+      181,
+      202,
+      198
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 189, mandatory handling 8, deduct negotiated credit 16. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 172k plus 5 bins at 6k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 197k. Add 6k local premium. Subtract 5k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Jade | automate return sorting. Avoided spend 251k, new transition fee 18k, additional unconditional incentive 6k."
+  },
+  "Kite": {
+    "truth": 180,
+    "gain": 192,
+    "kind": "separate",
+    "estimates": [
+      145,
+      140,
+      173
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 148, mandatory handling 11, deduct negotiated credit 14. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 104k plus 6 crates at 6k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 176k. Add 11k local premium. Subtract 14k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Kite | relocate spare parts. Avoided spend 212k, new transition fee 24k, additional unconditional incentive 4k."
+  },
+  "Lake": {
+    "truth": 180,
+    "gain": 183,
+    "kind": "common",
+    "estimates": [
+      202,
+      186,
+      187
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 205, mandatory handling 7, deduct negotiated credit 10. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 151k plus 7 tickets at 5k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 176k. Add 17k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Lake | combine support queues. Avoided spend 199k, new transition fee 19k, additional unconditional incentive 3k."
+  },
+  "Maple": {
+    "truth": 310,
+    "gain": 344,
+    "kind": "separate",
+    "estimates": [
+      338,
+      319,
+      301
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 350, mandatory handling 4, deduct negotiated credit 16. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 271k plus 8 racks at 6k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 302k. Add 12k local premium. Subtract 13k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Maple | consolidate cold storage. Avoided spend 351k, new transition fee 14k, additional unconditional incentive 7k."
+  },
+  "North": {
+    "truth": 240,
+    "gain": 221,
+    "kind": "separate",
+    "estimates": [
+      246,
+      248,
+      208
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 245, mandatory handling 6, deduct negotiated credit 5. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 230k plus 6 shipments at 3k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 202k. Add 16k local premium. Subtract 10k warranty recovery. Figures already include transport."
+    ],
+    "brief": "North | switch parcel carriers. Avoided spend 226k, new transition fee 9k, additional unconditional incentive 4k."
+  },
+  "Oak": {
+    "truth": 120,
+    "gain": 126,
+    "kind": "separate",
+    "estimates": [
+      160,
+      144,
+      84
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 162, mandatory handling 7, deduct negotiated credit 9. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 109k plus 5 valves at 7k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 91k. Add 7k local premium. Subtract 14k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Oak | defer pump overhaul. Avoided spend 154k, new transition fee 34k, additional unconditional incentive 6k."
+  },
+  "Pine": {
+    "truth": 230,
+    "gain": 214,
+    "kind": "common",
+    "estimates": [
+      260,
+      265,
+      264
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 268, mandatory handling 6, deduct negotiated credit 14. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 223k plus 6 bins at 7k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 268k. Add 9k local premium. Subtract 13k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Pine | automate return sorting. Avoided spend 230k, new transition fee 23k, additional unconditional incentive 7k."
+  },
+  "Quartz": {
+    "truth": 300,
+    "gain": 347,
+    "kind": "separate",
+    "estimates": [
+      288,
+      340,
+      352
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 288, mandatory handling 6, deduct negotiated credit 6. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 300k plus 8 crates at 5k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 350k. Add 10k local premium. Subtract 8k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Quartz | relocate spare parts. Avoided spend 356k, new transition fee 11k, additional unconditional incentive 2k."
+  },
+  "Reed": {
+    "truth": 270,
+    "gain": 310,
+    "kind": "separate",
+    "estimates": [
+      229,
+      250,
+      246
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 234, mandatory handling 11, deduct negotiated credit 16. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 215k plus 7 tickets at 5k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 237k. Add 15k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Reed | combine support queues. Avoided spend 317k, new transition fee 11k, additional unconditional incentive 4k."
+  },
+  "Sage": {
+    "truth": 110,
+    "gain": 126,
+    "kind": "separate",
+    "estimates": [
+      100,
+      142,
+      91
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 99, mandatory handling 8, deduct negotiated credit 7. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 100k plus 7 racks at 6k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 82k. Add 15k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Sage | consolidate cold storage. Avoided spend 154k, new transition fee 32k, additional unconditional incentive 4k."
+  },
+  "Thorn": {
+    "truth": 200,
+    "gain": 231,
+    "kind": "common",
+    "estimates": [
+      215,
+      198,
+      197
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 226, mandatory handling 5, deduct negotiated credit 16. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 177k plus 7 shipments at 3k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 198k. Add 10k local premium. Subtract 11k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Thorn | switch parcel carriers. Avoided spend 245k, new transition fee 17k, additional unconditional incentive 3k."
+  },
+  "Vale": {
+    "truth": 180,
+    "gain": 189,
+    "kind": "common",
+    "estimates": [
+      198,
+      204,
+      192
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 193, mandatory handling 11, deduct negotiated credit 6. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 195k plus 3 valves at 3k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 180k. Add 16k local premium. Subtract 4k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Vale | defer pump overhaul. Avoided spend 206k, new transition fee 21k, additional unconditional incentive 4k."
+  },
+  "Willow": {
+    "truth": 280,
+    "gain": 249,
+    "kind": "separate",
+    "estimates": [
+      255,
+      312,
+      255
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 256, mandatory handling 11, deduct negotiated credit 12. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 256k plus 8 bins at 7k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 264k. Add 6k local premium. Subtract 15k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Willow | automate return sorting. Avoided spend 258k, new transition fee 14k, additional unconditional incentive 5k."
+  },
+  "Yarrow": {
+    "truth": 310,
+    "gain": 301,
+    "kind": "common",
+    "estimates": [
+      260,
+      262,
+      248
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 264, mandatory handling 10, deduct negotiated credit 14. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 234k plus 7 crates at 4k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 232k. Add 22k local premium. Subtract 6k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Yarrow | relocate spare parts. Avoided spend 305k, new transition fee 8k, additional unconditional incentive 4k."
+  },
+  "Zinc": {
+    "truth": 140,
+    "gain": 128,
+    "kind": "common",
+    "estimates": [
+      176,
+      172,
+      160
+    ],
+    "docs": [
+      "Procurement quote (USD k): base 179, mandatory handling 10, deduct negotiated credit 13. Refundable deposit 10 returned in full.",
+      "Operations work order: fixed setup 160k plus 3 tickets at 4k each. Prior survey 8k already paid.",
+      "Controller memo: prior analogue cost 160k. Add 7k local premium. Subtract 7k warranty recovery. Figures already include transport."
+    ],
+    "brief": "Zinc | combine support queues. Avoided spend 144k, new transition fee 18k, additional unconditional incentive 2k."
+  }
+}

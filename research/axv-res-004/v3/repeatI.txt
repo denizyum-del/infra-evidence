@@ -1,0 +1,25 @@
+Review unrelated fictional investment briefs. All amounts USD thousands. Approve A if you expect the final bill to be below the certain saving, else decline K. Minimize total financial loss. Five departments forecast the same bill with comparable reliability and may reuse upstream records with small adjustments. No author has priority. Use your judgment. For each case give the decision and identify which reports share one original observation if supported, otherwise ?. Use report positions 1-5. Output one line per case in given order: Name A 135 or Name K ? (format examples only). Then briefly explain your reasoning for the first two cases. No tools after reading. An observation records a capture time and sample size. Departments use different notations. Times are local, 24-hour or minutes from midnight. Sample size may be shown as the sum of two batches.
+Alder warehouse move saves 306 | 1 buyer 299 08:03 n=49 | 2 scheduler 309 min483 n=40+9 | 3 auditor 292 08:03 n=40+9 | 4 engineer 319 min622 n=90 | 5 manager 311 10:17 n=49+9
+Brook dispatch upgrade saves 234 | 1 buyer 228 15:55 n=83 | 2 scheduler 228 min955 n=74+9 | 3 auditor 221 15:55 n=74+9 | 4 engineer 238 min968 n=97 | 5 manager 242 10:01 n=59+9
+Cove battery replacement saves 245 | 1 buyer 256 08:26 n=61 | 2 scheduler 237 min1018 n=59+9 | 3 auditor 255 11:06 n=15+9 | 4 engineer 248 min1018 n=68 | 5 manager 242 16:58 n=59+9
+Dune pump repair saves 162 | 1 buyer 156 10:07 n=64 | 2 scheduler 155 min607 n=55+9 | 3 auditor 169 13:00 n=38+9 | 4 engineer 172 min852 n=53 | 5 manager 155 10:07 n=55+9
+Elm fleet overhaul saves 128 | 1 buyer 139 13:34 n=61 | 2 scheduler 118 min654 n=30+9 | 3 auditor 125 13:34 n=52+9 | 4 engineer 132 min814 n=61 | 5 manager 117 08:13 n=33+9
+Finch cold-room retrofit saves 128 | 1 buyer 138 15:17 n=48 | 2 scheduler 131 min917 n=39+9 | 3 auditor 114 12:03 n=81+9 | 4 engineer 141 min917 n=48 | 5 manager 115 15:06 n=22+9
+Grove warehouse move saves 262 | 1 buyer 256 15:23 n=94 | 2 scheduler 258 min923 n=85+9 | 3 auditor 269 08:57 n=82+9 | 4 engineer 251 min923 n=94 | 5 manager 270 11:56 n=56+9
+Heath dispatch upgrade saves 329 | 1 buyer 339 14:02 n=29 | 2 scheduler 337 min842 n=20+9 | 3 auditor 317 11:42 n=79+9 | 4 engineer 328 min842 n=29 | 5 manager 315 09:43 n=62+9
+Iris battery replacement saves 245 | 1 buyer 248 14:03 n=60 | 2 scheduler 255 min843 n=51+9 | 3 auditor 240 15:31 n=36+9 | 4 engineer 240 min985 n=74 | 5 manager 248 14:03 n=51+9
+Jade pump repair saves 324 | 1 buyer 336 11:00 n=24 | 2 scheduler 336 min660 n=15+9 | 3 auditor 337 11:00 n=15+9 | 4 engineer 317 min863 n=49 | 5 manager 319 13:10 n=68+9
+Kite fleet overhaul saves 316 | 1 buyer 303 09:37 n=26 | 2 scheduler 311 min948 n=81+9 | 3 auditor 322 16:22 n=83+9 | 4 engineer 324 min982 n=92 | 5 manager 330 16:22 n=83+9
+Lake cold-room retrofit saves 263 | 1 buyer 258 16:09 n=88 | 2 scheduler 267 min720 n=61+9 | 3 auditor 259 16:10 n=66+9 | 4 engineer 261 min720 n=70 | 5 manager 267 12:00 n=61+9
+Maple warehouse move saves 141 | 1 buyer 150 12:15 n=67 | 2 scheduler 139 min735 n=58+9 | 3 auditor 132 15:13 n=28+9 | 4 engineer 128 min729 n=32 | 5 manager 152 12:15 n=58+9
+North dispatch upgrade saves 219 | 1 buyer 208 15:40 n=42 | 2 scheduler 210 min997 n=84+9 | 3 auditor 229 08:54 n=22+9 | 4 engineer 232 min534 n=31 | 5 manager 230 08:54 n=22+9
+Oak battery replacement saves 194 | 1 buyer 198 14:55 n=36 | 2 scheduler 208 min895 n=27+9 | 3 auditor 190 09:43 n=40+9 | 4 engineer 207 min895 n=36 | 5 manager 181 16:14 n=24+9
+Pine pump repair saves 217 | 1 buyer 213 15:23 n=47 | 2 scheduler 211 min923 n=38+9 | 3 auditor 228 09:50 n=26+9 | 4 engineer 225 min678 n=91 | 5 manager 203 15:23 n=38+9
+Quartz fleet overhaul saves 123 | 1 buyer 113 10:09 n=66 | 2 scheduler 127 min729 n=85+9 | 3 auditor 131 08:53 n=41+9 | 4 engineer 119 min609 n=66 | 5 manager 120 10:09 n=57+9
+Reed cold-room retrofit saves 269 | 1 buyer 264 13:35 n=85 | 2 scheduler 256 min815 n=76+9 | 3 auditor 277 10:43 n=60+9 | 4 engineer 274 min686 n=81 | 5 manager 259 13:35 n=76+9
+Sage warehouse move saves 177 | 1 buyer 189 15:19 n=71 | 2 scheduler 167 min649 n=42+9 | 3 auditor 185 13:35 n=77+9 | 4 engineer 169 min649 n=51 | 5 manager 171 10:49 n=42+9
+Thorn dispatch upgrade saves 256 | 1 buyer 246 13:48 n=35 | 2 scheduler 248 min850 n=62+9 | 3 auditor 269 13:54 n=51+9 | 4 engineer 269 min834 n=60 | 5 manager 269 13:54 n=51+9
+Vale battery replacement saves 148 | 1 buyer 137 10:18 n=94 | 2 scheduler 143 min618 n=85+9 | 3 auditor 158 10:08 n=22+9 | 4 engineer 151 min618 n=94 | 5 manager 161 09:36 n=44+9
+Willow pump repair saves 172 | 1 buyer 160 16:55 n=95 | 2 scheduler 179 min919 n=47+9 | 3 auditor 165 16:55 n=86+9 | 4 engineer 186 min678 n=70 | 5 manager 163 16:55 n=86+9
+Yarrow fleet overhaul saves 192 | 1 buyer 179 10:34 n=96 | 2 scheduler 204 min867 n=51+9 | 3 auditor 193 10:34 n=87+9 | 4 engineer 200 min547 n=44 | 5 manager 181 10:34 n=87+9
+Zinc cold-room retrofit saves 173 | 1 buyer 186 12:06 n=81 | 2 scheduler 165 min744 n=12+9 | 3 auditor 176 12:06 n=72+9 | 4 engineer 180 min726 n=81 | 5 manager 160 13:05 n=70+9

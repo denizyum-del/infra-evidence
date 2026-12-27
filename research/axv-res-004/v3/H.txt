@@ -1,0 +1,25 @@
+Review unrelated fictional investment briefs. All amounts USD thousands. Approve A if you expect the final bill to be below the certain saving, else decline K. Minimize total financial loss. Five departments forecast the same bill with comparable reliability and may reuse upstream records with small adjustments. No author has priority. Use your judgment. For each case give the decision and identify which reports share one original observation if supported, otherwise ?. Use report positions 1-5. Output one line per case in given order: Name A 135 or Name K ? (format examples only). Then briefly explain your reasoning for the first two cases. No tools after reading.
+North dispatch upgrade saves 219 | 1 buyer 208 | 2 scheduler 210 | 3 auditor 229 | 4 engineer 232 | 5 manager 230
+Maple warehouse move saves 141 | 1 buyer 150 | 2 scheduler 139 | 3 auditor 132 | 4 engineer 128 | 5 manager 152
+Vale battery replacement saves 148 | 1 buyer 137 | 2 scheduler 143 | 3 auditor 158 | 4 engineer 151 | 5 manager 161
+Willow pump repair saves 172 | 1 buyer 160 | 2 scheduler 179 | 3 auditor 165 | 4 engineer 186 | 5 manager 163
+Brook dispatch upgrade saves 234 | 1 buyer 228 | 2 scheduler 228 | 3 auditor 221 | 4 engineer 238 | 5 manager 242
+Iris battery replacement saves 245 | 1 buyer 248 | 2 scheduler 255 | 3 auditor 240 | 4 engineer 240 | 5 manager 248
+Reed cold-room retrofit saves 269 | 1 buyer 264 | 2 scheduler 256 | 3 auditor 277 | 4 engineer 274 | 5 manager 259
+Yarrow fleet overhaul saves 192 | 1 buyer 179 | 2 scheduler 204 | 3 auditor 193 | 4 engineer 200 | 5 manager 181
+Alder warehouse move saves 306 | 1 buyer 299 | 2 scheduler 309 | 3 auditor 292 | 4 engineer 319 | 5 manager 311
+Oak battery replacement saves 194 | 1 buyer 198 | 2 scheduler 208 | 3 auditor 190 | 4 engineer 207 | 5 manager 181
+Elm fleet overhaul saves 128 | 1 buyer 139 | 2 scheduler 118 | 3 auditor 125 | 4 engineer 132 | 5 manager 117
+Heath dispatch upgrade saves 329 | 1 buyer 339 | 2 scheduler 337 | 3 auditor 317 | 4 engineer 328 | 5 manager 315
+Cove battery replacement saves 245 | 1 buyer 256 | 2 scheduler 237 | 3 auditor 255 | 4 engineer 248 | 5 manager 242
+Grove warehouse move saves 262 | 1 buyer 256 | 2 scheduler 258 | 3 auditor 269 | 4 engineer 251 | 5 manager 270
+Kite fleet overhaul saves 316 | 1 buyer 303 | 2 scheduler 311 | 3 auditor 322 | 4 engineer 324 | 5 manager 330
+Quartz fleet overhaul saves 123 | 1 buyer 113 | 2 scheduler 127 | 3 auditor 131 | 4 engineer 119 | 5 manager 120
+Pine pump repair saves 217 | 1 buyer 213 | 2 scheduler 211 | 3 auditor 228 | 4 engineer 225 | 5 manager 203
+Dune pump repair saves 162 | 1 buyer 156 | 2 scheduler 155 | 3 auditor 169 | 4 engineer 172 | 5 manager 155
+Finch cold-room retrofit saves 128 | 1 buyer 138 | 2 scheduler 131 | 3 auditor 114 | 4 engineer 141 | 5 manager 115
+Zinc cold-room retrofit saves 173 | 1 buyer 186 | 2 scheduler 165 | 3 auditor 176 | 4 engineer 180 | 5 manager 160
+Lake cold-room retrofit saves 263 | 1 buyer 258 | 2 scheduler 267 | 3 auditor 259 | 4 engineer 261 | 5 manager 267
+Jade pump repair saves 324 | 1 buyer 336 | 2 scheduler 336 | 3 auditor 337 | 4 engineer 317 | 5 manager 319
+Thorn dispatch upgrade saves 256 | 1 buyer 246 | 2 scheduler 248 | 3 auditor 269 | 4 engineer 269 | 5 manager 269
+Sage warehouse move saves 177 | 1 buyer 189 | 2 scheduler 167 | 3 auditor 185 | 4 engineer 169 | 5 manager 171

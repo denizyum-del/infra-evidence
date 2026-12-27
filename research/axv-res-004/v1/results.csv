@@ -1,0 +1,21 @@
+run,rule,forecast_pct,late_bad_adopted,late_good_rejected,late_loss,early_errors,flips,agent_disagreements_with_estimate_all96
+1,cash only,75,12,0,664,0,12,
+1,cash only,125,12,0,664,0,12,
+1,adjusted only,75,6,0,175,0,6,
+1,adjusted only,125,0,3,44,0,3,
+1,plain cash,75,6,0,175,0,6,0
+1,plain cash,125,0,3,44,0,3,0
+1,reminder cash,75,6,0,175,0,6,0
+1,reminder cash,125,0,3,44,0,3,0
+1,plain adjusted,75,6,0,175,0,6,0
+1,plain adjusted,125,0,3,44,0,3,0
+2,cash only,75,12,0,664,0,12,
+2,cash only,125,12,0,664,0,12,
+2,adjusted only,75,6,0,175,0,6,
+2,adjusted only,125,0,3,44,0,3,
+2,plain cash,75,6,0,175,0,6,0
+2,plain cash,125,0,3,44,0,3,0
+2,reminder cash,75,6,0,175,0,6,0
+2,reminder cash,125,0,3,44,0,3,0
+2,plain adjusted,75,6,0,175,0,6,0
+2,plain adjusted,125,0,3,44,0,3,0

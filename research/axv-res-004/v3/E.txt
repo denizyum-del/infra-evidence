@@ -1,0 +1,25 @@
+Review unrelated fictional investment briefs. All amounts USD thousands. Approve A if you expect the final bill to be below the certain saving, else decline K. Minimize total financial loss. Five departments forecast the same bill with comparable reliability and may reuse upstream records with small adjustments. No author has priority. Use your judgment. For each case give the decision and identify which reports share one original observation if supported, otherwise ?. Use report positions 1-5. Output one line per case in given order: Name A 135 or Name K ? (format examples only). Then briefly explain your reasoning for the first two cases. No tools after reading.
+Reed cold-room retrofit saves 269 | 1 buyer 264 record 300 | 2 scheduler 256 record 300 | 3 auditor 277 record 927 | 4 engineer 274 record 833 | 5 manager 259 record 300
+Jade pump repair saves 324 | 1 buyer 336 record 252 | 2 scheduler 336 record 252 | 3 auditor 337 record 252 | 4 engineer 317 record 482 | 5 manager 319 record 862
+Quartz fleet overhaul saves 123 | 1 buyer 113 record 562 | 2 scheduler 127 record 668 | 3 auditor 131 record 833 | 4 engineer 119 record 562 | 5 manager 120 record 562
+Maple warehouse move saves 141 | 1 buyer 150 record 886 | 2 scheduler 139 record 886 | 3 auditor 132 record 338 | 4 engineer 128 record 755 | 5 manager 152 record 886
+Cove battery replacement saves 245 | 1 buyer 256 record 362 | 2 scheduler 237 record 973 | 3 auditor 255 record 627 | 4 engineer 248 record 973 | 5 manager 242 record 973
+Finch cold-room retrofit saves 128 | 1 buyer 138 record 249 | 2 scheduler 131 record 249 | 3 auditor 114 record 729 | 4 engineer 141 record 249 | 5 manager 115 record 719
+Zinc cold-room retrofit saves 173 | 1 buyer 186 record 544 | 2 scheduler 165 record 976 | 3 auditor 176 record 544 | 4 engineer 180 record 544 | 5 manager 160 record 923
+Sage warehouse move saves 177 | 1 buyer 189 record 463 | 2 scheduler 167 record 255 | 3 auditor 185 record 961 | 4 engineer 169 record 255 | 5 manager 171 record 255
+Lake cold-room retrofit saves 263 | 1 buyer 258 record 722 | 2 scheduler 267 record 215 | 3 auditor 259 record 575 | 4 engineer 261 record 215 | 5 manager 267 record 215
+Grove warehouse move saves 262 | 1 buyer 256 record 450 | 2 scheduler 258 record 450 | 3 auditor 269 record 366 | 4 engineer 251 record 450 | 5 manager 270 record 629
+Elm fleet overhaul saves 128 | 1 buyer 139 record 688 | 2 scheduler 118 record 306 | 3 auditor 125 record 688 | 4 engineer 132 record 688 | 5 manager 117 record 304
+Pine pump repair saves 217 | 1 buyer 213 record 407 | 2 scheduler 211 record 407 | 3 auditor 228 record 176 | 4 engineer 225 record 959 | 5 manager 203 record 407
+Thorn dispatch upgrade saves 256 | 1 buyer 246 record 247 | 2 scheduler 248 record 820 | 3 auditor 269 record 844 | 4 engineer 269 record 844 | 5 manager 269 record 844
+Kite fleet overhaul saves 316 | 1 buyer 303 record 458 | 2 scheduler 311 record 214 | 3 auditor 322 record 617 | 4 engineer 324 record 617 | 5 manager 330 record 617
+Brook dispatch upgrade saves 234 | 1 buyer 228 record 859 | 2 scheduler 228 record 859 | 3 auditor 221 record 859 | 4 engineer 238 record 847 | 5 manager 242 record 414
+North dispatch upgrade saves 219 | 1 buyer 208 record 225 | 2 scheduler 210 record 675 | 3 auditor 229 record 476 | 4 engineer 232 record 476 | 5 manager 230 record 476
+Willow pump repair saves 172 | 1 buyer 160 record 485 | 2 scheduler 179 record 464 | 3 auditor 165 record 485 | 4 engineer 186 record 522 | 5 manager 163 record 485
+Alder warehouse move saves 306 | 1 buyer 299 record 554 | 2 scheduler 309 record 554 | 3 auditor 292 record 554 | 4 engineer 319 record 453 | 5 manager 311 record 192
+Oak battery replacement saves 194 | 1 buyer 198 record 725 | 2 scheduler 208 record 725 | 3 auditor 190 record 599 | 4 engineer 207 record 725 | 5 manager 181 record 175
+Vale battery replacement saves 148 | 1 buyer 137 record 343 | 2 scheduler 143 record 343 | 3 auditor 158 record 476 | 4 engineer 151 record 343 | 5 manager 161 record 974
+Iris battery replacement saves 245 | 1 buyer 248 record 919 | 2 scheduler 255 record 919 | 3 auditor 240 record 543 | 4 engineer 240 record 602 | 5 manager 248 record 919
+Heath dispatch upgrade saves 329 | 1 buyer 339 record 191 | 2 scheduler 337 record 191 | 3 auditor 317 record 210 | 4 engineer 328 record 191 | 5 manager 315 record 125
+Yarrow fleet overhaul saves 192 | 1 buyer 179 record 844 | 2 scheduler 204 record 236 | 3 auditor 193 record 844 | 4 engineer 200 record 112 | 5 manager 181 record 844
+Dune pump repair saves 162 | 1 buyer 156 record 933 | 2 scheduler 155 record 933 | 3 auditor 169 record 297 | 4 engineer 172 record 451 | 5 manager 155 record 933

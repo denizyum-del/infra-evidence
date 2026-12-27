@@ -1,0 +1,4 @@
+group,n,mean_A,mean_ABC,better,equal,worse,pass_all_groups_only
+all,10000,111.4926,75.2847,8121,322,1557,5908
+common,10000,54.748,53.93,2574,4920,2506,
+separate,10000,56.7446,21.3547,8440,555,1005,

@@ -1,0 +1,13 @@
+method,copy_correct_out_of_16,weighted_errors,loss
+H,4,14.0,199.0
+H,8,13.0,178.67
+H,12,12.0,158.33
+I,4,5.0,62.0
+I,8,8.67,98.67
+I,12,12.33,135.33
+metadata,4,4.0,43.0
+metadata,8,8.0,86.0
+metadata,12,12.0,129.0
+majority,4,12.0,163.0
+majority,8,8.0,108.67
+majority,12,4.0,54.33

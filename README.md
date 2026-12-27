@@ -4,6 +4,10 @@
 
 [Bounds 15](#bounds-15) · [Original 50](#original-50) · [Website](https://axelviq.com/)
 
+## Related research
+
+[When five reports contain only three observations](research/axv-res-004/) · Three separate decision pilots with reproducible scoring. These synthetic studies are outside the 65-case benchmark.
+
 ## Bounds 15
 
 **Can an AI give the right verdict for the wrong numerical reason?** In one run, 14 of 15 verdicts were correct, but only 13 included both correct bounds. This small pilot shows why checking a yes/no answer alone can hide a quantitative error.
