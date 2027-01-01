@@ -6,6 +6,8 @@
 
 ## Related research
 
+[Which records does a cheap audit leave behind?](research/axv-res-007/) · Four simulated audit queues across LinuxArena and ATBench.
+
 [What changes when evaluations leave records out?](research/axv-res-005/) · Three reproducible analyses of missing outcomes, task selection and false alarms.
 
 [When five reports contain only three observations](research/axv-res-004/) · Three separate decision pilots with reproducible scoring. These synthetic studies are outside the 65-case benchmark.
